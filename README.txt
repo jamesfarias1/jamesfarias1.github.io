@@ -1,0 +1,1 @@
+James Farias Ministry - modern bilingual landing page with clearer, easy-to-read typography. EN/PT, Planning Center Giving, and contact email preserved. Upload ZIP to Cloudflare Pages or Wix Headless.
