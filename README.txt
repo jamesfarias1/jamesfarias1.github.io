@@ -1,1 +1,1 @@
-James Farias Ministry - modern bilingual single-page website with updated logo in header and hero. Upload ZIP to Cloudflare Pages or Wix Headless. The image retains the provenance label present in the provided artwork. Verify appearance and links before publishing.
+Bilingual site expanded to three languages: English (EN), Portuguese (PT), Spanish (ES). Single-page layout, logo, Planning Center Giving and contact preserved. Upload ZIP to Cloudflare Pages or Wix Headless. Preview all languages on desktop and mobile before replacing your live site.
