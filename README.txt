@@ -1,0 +1,1 @@
+Updated James Farias Ministry website. The homepage now has a clean, image-free hero background and a new Our Calling + From Prayer to Nations section inspired by the user reference. English, Portuguese, Spanish and Giving page remain included. Open index.html with all files in the same folder. Visual in this file was generated with Microsoft Copilot.
